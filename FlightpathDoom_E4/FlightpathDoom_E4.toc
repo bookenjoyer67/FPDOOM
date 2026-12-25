@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Flightpath Doom map data (E4)
+## Notes: Freedoom episode 4 maps for Flightpath Doom.
+## Author: Flightpath Doom contributors
+## Version: 0.4.0
+## Dependencies: FlightpathDoom
+## LoadOnDemand: 1
+E4M1.lua
+E4M2.lua
+E4M3.lua
+E4M4.lua
+E4M5.lua
+E4M6.lua
+E4M7.lua
+E4M8.lua
+E4M9.lua

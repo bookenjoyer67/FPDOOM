@@ -3,7 +3,7 @@
 set -euo pipefail
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-root="$(cd "$here/../.." && pwd)"
+root="$(cd "$here/.." && pwd)"
 version="$(sed -n 's/^## Version: //p' "$root/FlightpathDoom/FlightpathDoom.toc" | tr -d '\r')"
 out="$root/dist/FlightpathDoom-${version}.zip"
 stage="$(mktemp -d "${TMPDIR:-/tmp}/flightpath-doom-package.XXXXXX")"
@@ -11,7 +11,6 @@ trap 'rm -rf "$stage"' EXIT
 
 mkdir -p "$root/dist"
 cp -a "$root/FlightpathDoom" "$stage/FlightpathDoom"
-rm -rf "$stage/FlightpathDoom/tests"
 for e in 1 2 3 4; do
 	cp -a "$root/FlightpathDoom_E$e" "$stage/FlightpathDoom_E$e"
 done

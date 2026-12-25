@@ -1,6 +1,6 @@
 -- Freedoom soundtrack playback: level/intermission/finale tracks, stop on
 -- pause/landing, music toggle, failure handling, and presence of all OGG files.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq, contains = H.check, H.eq, H.contains
 

@@ -1,6 +1,6 @@
 -- A fresh session that starts at low (saved from an earlier slow session) tries
 -- high again once frames have been cheap for 8 seconds.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq, contains = H.check, H.eq, H.contains
 

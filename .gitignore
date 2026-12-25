@@ -1,0 +1,8 @@
+# Generated release packages
+dist/
+*.zip
+
+# Editor / OS noise
+.DS_Store
+*~
+*.log

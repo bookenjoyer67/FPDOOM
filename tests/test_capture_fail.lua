@@ -1,6 +1,6 @@
 -- If WoW refuses SetPropagateKeyboardInput (combat lockdown), the addon must
 -- not enable the keyboard anyway; it stays safely paused with an explanation.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq, contains = H.check, H.eq, H.contains
 

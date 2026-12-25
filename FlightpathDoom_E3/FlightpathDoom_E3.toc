@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Flightpath Doom map data (E3)
+## Notes: Freedoom episode 3 maps for Flightpath Doom.
+## Author: Flightpath Doom contributors
+## Version: 0.4.0
+## Dependencies: FlightpathDoom
+## LoadOnDemand: 1
+E3M1.lua
+E3M2.lua
+E3M3.lua
+E3M4.lua
+E3M5.lua
+E3M6.lua
+E3M7.lua
+E3M8.lua
+E3M9.lua

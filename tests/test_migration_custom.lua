@@ -1,6 +1,6 @@
 -- A v0.1 save with a deliberate custom size keeps that width and does not get
 -- switched to auto by UI-scale changes; size auto remains available.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq = H.check, H.eq
 

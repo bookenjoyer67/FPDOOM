@@ -1,6 +1,6 @@
 -- New FPS-style default controls: WASD + hold-RMB look + LMB fire + E use,
 -- no letter turn keys, wheel weapon cycling, and wheel zoom on the automap.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq = H.check, H.eq
 

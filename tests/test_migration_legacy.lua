@@ -1,6 +1,6 @@
 -- v0.1 saved settings with the old fixed 640 default and qwerty layout migrate
 -- to responsive sizing and the FPS layout, while preserving other choices.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq = H.check, H.eq
 

@@ -3,7 +3,7 @@
 set -euo pipefail
 
 here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-root="$(cd "$here/../.." && pwd)"
+root="$(cd "$here/.." && pwd)"
 cd "$root"
 
 export WOWDOOM_ADDONS="$root"
@@ -21,7 +21,7 @@ count=0
 while IFS= read -r -d '' f; do
 	"$LUAC" -p "$f"
 	count=$((count + 1))
-done < <(find FlightpathDoom/src FlightpathDoom/data FlightpathDoom/tests \
+done < <(find FlightpathDoom/src FlightpathDoom/data tests \
 	FlightpathDoom_E1 FlightpathDoom_E2 FlightpathDoom_E3 FlightpathDoom_E4 \
 	-name '*.lua' -print0 | sort -z)
 "$LUAC" -p FlightpathDoom/src/main.lua

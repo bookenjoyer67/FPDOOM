@@ -1,11 +1,11 @@
 -- Shared harness for headless Flightpath Doom tests (LuaJIT + mock_wow.lua).
 local H = {}
-local ROOT = os.getenv("FPD_ROOT") or "/home/computing/wow-addons"
+local ROOT = os.getenv("FPD_ROOT") or os.getenv("WOWDOOM_ADDONS") or "."
 H.ROOT = ROOT
 
 function H.boot(opts)
 	opts = opts or {}
-	local M = dofile(ROOT .. "/FlightpathDoom/tests/mock_wow.lua")
+	local M = dofile(ROOT .. "/tests/mock_wow.lua")
 	M.playerName = opts.playerName or "Tester"
 	M.realm = opts.realm or "TestRealm"
 	if opts.taxi ~= nil then M.taxi = opts.taxi end

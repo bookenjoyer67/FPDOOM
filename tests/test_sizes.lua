@@ -1,6 +1,6 @@
 -- Responsive default window sizing, UI-scale changes, custom sizes and the
 -- bottom-right drag-to-resize grip.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq, contains = H.check, H.eq, H.contains
 

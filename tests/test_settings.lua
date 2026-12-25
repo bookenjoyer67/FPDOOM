@@ -1,6 +1,6 @@
 -- Settings panel: every control, slider dragging/wheeling, slash-command sync,
 -- pause-first opening, modal blocker, combat/landing safety, reset actions.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq, contains = H.check, H.eq, H.contains
 

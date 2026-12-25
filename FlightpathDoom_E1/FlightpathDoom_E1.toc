@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: Flightpath Doom map data (E1)
+## Notes: Freedoom episode 1 maps for Flightpath Doom.
+## Author: Flightpath Doom contributors
+## Version: 0.4.0
+## Dependencies: FlightpathDoom
+## LoadOnDemand: 1
+E1M1.lua
+E1M2.lua
+E1M3.lua
+E1M4.lua
+E1M5.lua
+E1M6.lua
+E1M7.lua
+E1M8.lua
+E1M9.lua

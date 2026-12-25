@@ -1,5 +1,5 @@
 -- autoClose = off: landing pauses and keeps the window open, without capture.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq, contains = H.check, H.eq, H.contains
 

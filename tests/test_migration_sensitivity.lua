@@ -1,7 +1,7 @@
 -- The old 1.0 mouse-look default is raised to the new 2.5 default, while
 -- already-custom sensitivity values survive unchanged. DBs at v2 (0.2.0) are
 -- migrated too.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq = H.check, H.eq
 

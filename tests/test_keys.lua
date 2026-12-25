@@ -1,6 +1,6 @@
 -- keys wow: use the character's WoW movement binds (AZERTY-style here) and
 -- action-bar number keys, while unbound QWERTY fallbacks still work.
-package.path = "./FlightpathDoom/tests/?.lua;" .. package.path
+package.path = "./tests/?.lua;" .. package.path
 local H = require("harness")
 local check, eq = H.check, H.eq
 
