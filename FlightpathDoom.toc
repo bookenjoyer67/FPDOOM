@@ -1,0 +1,26 @@
+## Interface: 16001
+## Title: Flightpath Doom
+## Notes: Play a full Doom-engine game (Freedoom) on a taxi flight. Type /fpdoom.
+## Author: Flightpath Doom contributors
+## Version: 0.4.0
+## SavedVariables: FlightpathDoomDB
+## IconTexture: Interface\AddOns\FlightpathDoom\tex\icon
+## X-License: GPL-2.0-or-later
+## X-Category: Miscellaneous
+## X-Compatible-With: forever
+
+src\core.lua
+data\info.lua
+data\assets.lua
+src\level.lua
+src\draw.lua
+src\render.lua
+src\p_mobj.lua
+src\p_enemy.lua
+src\p_player.lua
+src\p_spec.lua
+src\game.lua
+src\automap.lua
+src\savegame.lua
+src\sound.lua
+src\main.lua
