@@ -1,6 +1,6 @@
 # Flightpath Doom
 
-Play a full Doom-engine game while your gryphon flies you across Azeroth.
+Play a full Doom-engine game while your flappy flies you across Azeroth.
 
 Flightpath Doom is a standalone addon for **WoW Forever 1.60** (Interface 16001). It bundles **Freedoom: Phase 1** (36 maps, four episodes) and a Lua port of id Software's Doom engine, drawn with WoW's own UI textures. Take a taxi, click Continue or New Game on the card, and play until you land.
 
